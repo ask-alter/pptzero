@@ -1,0 +1,1151 @@
+{
+  "conference_research": {
+    "n": 333,
+    "distinct_sources": 296,
+    "distinct_github_owners": 72,
+    "pptx": 90,
+    "pdf": 243,
+    "lang": {
+      "en": 319,
+      "zh": 2,
+      "latin_script": 3,
+      "non_en_latin": 9
+    },
+    "rights": {
+      "open_license": 30,
+      "no_explicit_or_no_license": 303
+    },
+    "pages_median": 28,
+    "pages_min": 8,
+    "pages_max": 164,
+    "pages_iqr": [
+      20.0,
+      42.0
+    ],
+    "words_per_page_mean_median": 42.62,
+    "deck_median_words_per_page_median": 40,
+    "pictures_per_page_median": 1.0,
+    "share_of_pages_with_large_image_median": 0.5,
+    "median_title_chars_median": 26,
+    "aspect_ratio_buckets_pct": {
+      "16:10": 0.3,
+      "16:9": 83.8,
+      "4:3": 15.2,
+      "other": 0.6
+    },
+    "top_fonts_by_span_count": [
+      [
+        "arialmt",
+        27538
+      ],
+      [
+        "calibri",
+        26371
+      ],
+      [
+        "cmss10",
+        17856
+      ],
+      [
+        "lmsans10-regular",
+        12651
+      ],
+      [
+        "cmr10",
+        8526
+      ],
+      [
+        "arial-boldmt",
+        7409
+      ],
+      [
+        "calibri-bold",
+        7225
+      ],
+      [
+        "aptos",
+        6006
+      ]
+    ],
+    "pdf_overlay_analysis": {
+      "pdf_n": 243,
+      "pdf_physical_pages_median": 31,
+      "estimated_non_overlay_pages_median": 23,
+      "overlay_inflation_ratio_median": 1.12,
+      "overlay_inflation_p90": 2.26,
+      "adjacent_containment85_share_median": 0.125,
+      "decks_with_overlay_share_ge_30pct": 87
+    }
+  },
+  "conference_tutorial": {
+    "n": 31,
+    "distinct_sources": 24,
+    "distinct_github_owners": 6,
+    "pptx": 15,
+    "pdf": 16,
+    "lang": {
+      "en": 30,
+      "non_en_latin": 1
+    },
+    "rights": {
+      "open_license": 13,
+      "no_explicit_or_no_license": 18
+    },
+    "pages_median": 33,
+    "pages_min": 8,
+    "pages_max": 124,
+    "pages_iqr": [
+      18.0,
+      54.0
+    ],
+    "words_per_page_mean_median": 42.3,
+    "deck_median_words_per_page_median": 32.5,
+    "pictures_per_page_median": 1.36,
+    "share_of_pages_with_large_image_median": 0.725,
+    "median_title_chars_median": 24,
+    "aspect_ratio_buckets_pct": {
+      "16:9": 90.3,
+      "4:3": 8.4,
+      "other": 1.4
+    },
+    "top_fonts_by_span_count": [
+      [
+        "lato light",
+        1645
+      ],
+      [
+        "calibri",
+        1602
+      ],
+      [
+        "cmss10",
+        1374
+      ],
+      [
+        "arialmt",
+        1037
+      ],
+      [
+        "opensans-regular",
+        1008
+      ],
+      [
+        "trebuchetms",
+        977
+      ],
+      [
+        "cmss8",
+        855
+      ],
+      [
+        "nunito",
+        587
+      ]
+    ],
+    "pdf_overlay_analysis": {
+      "pdf_n": 16,
+      "pdf_physical_pages_median": 32.0,
+      "estimated_non_overlay_pages_median": 31.0,
+      "overlay_inflation_ratio_median": 1.06,
+      "overlay_inflation_p90": 1.24,
+      "adjacent_containment85_share_median": 0.064,
+      "decks_with_overlay_share_ge_30pct": 2
+    }
+  },
+  "grant_pitch_intl": {
+    "n": 2,
+    "distinct_sources": 2,
+    "distinct_github_owners": 2,
+    "pptx": 2,
+    "pdf": 0,
+    "lang": {
+      "en": 2
+    },
+    "rights": {
+      "no_explicit_or_no_license": 2
+    },
+    "pages_median": 12.5,
+    "pages_min": 11,
+    "pages_max": 14,
+    "pages_iqr": null,
+    "words_per_page_mean_median": 199.73,
+    "deck_median_words_per_page_median": 186.25,
+    "pictures_per_page_median": 0.79,
+    "share_of_pages_with_large_image_median": 0.321,
+    "median_title_chars_median": 33.5,
+    "aspect_ratio_buckets_pct": {
+      "16:9": 56.0,
+      "4:3": 44.0
+    },
+    "top_fonts_by_span_count": [
+      [
+        "arial",
+        441
+      ],
+      [
+        "courier new",
+        110
+      ],
+      [
+        "georgia",
+        52
+      ]
+    ]
+  },
+  "group_meeting_seminar": {
+    "n": 1,
+    "distinct_sources": 1,
+    "distinct_github_owners": 1,
+    "pptx": 0,
+    "pdf": 1,
+    "lang": {
+      "en": 1
+    },
+    "rights": {
+      "no_explicit_or_no_license": 1
+    },
+    "pages_median": 46,
+    "pages_min": 46,
+    "pages_max": 46,
+    "pages_iqr": null,
+    "words_per_page_mean_median": 46.48,
+    "deck_median_words_per_page_median": 46.0,
+    "pictures_per_page_median": 0.67,
+    "share_of_pages_with_large_image_median": 0.587,
+    "median_title_chars_median": 31.0,
+    "aspect_ratio_buckets_pct": {
+      "4:3": 100.0
+    },
+    "top_fonts_by_span_count": [
+      [
+        "cmss10",
+        1757
+      ],
+      [
+        "cmss8",
+        1214
+      ],
+      [
+        "cmss12",
+        435
+      ],
+      [
+        "cmssbx10",
+        146
+      ],
+      [
+        "cmmi10",
+        19
+      ]
+    ]
+  },
+  "nsfc_experience": {
+    "n": 8,
+    "distinct_sources": 8,
+    "distinct_github_owners": null,
+    "pptx": 1,
+    "pdf": 7,
+    "lang": {
+      "zh": 8
+    },
+    "rights": {
+      "no_explicit_or_no_license": 8
+    },
+    "pages_median": 18.0,
+    "pages_min": 11,
+    "pages_max": 55,
+    "pages_iqr": [
+      11.2,
+      35.0
+    ],
+    "words_per_page_mean_median": 80.71,
+    "deck_median_words_per_page_median": 81.25,
+    "pictures_per_page_median": 2.52,
+    "share_of_pages_with_large_image_median": 1.0,
+    "median_title_chars_median": 7.75,
+    "aspect_ratio_buckets_pct": {
+      "16:9": 37.3,
+      "4:3": 56.8,
+      "other": 5.9
+    },
+    "top_fonts_by_span_count": [
+      [
+        "î¢èíñåºú,bold",
+        1603
+      ],
+      [
+        "stzhongsong",
+        783
+      ],
+      [
+        "wingdings-regular",
+        716
+      ],
+      [
+        "î¢èíñåºú",
+        590
+      ],
+      [
+        "simhei",
+        413
+      ],
+      [
+        "ëîìå",
+        295
+      ],
+      [
+        "arial",
+        230
+      ],
+      [
+        "wingdings",
+        216
+      ]
+    ],
+    "pdf_overlay_analysis": {
+      "pdf_n": 7,
+      "pdf_physical_pages_median": 16,
+      "estimated_non_overlay_pages_median": 14,
+      "overlay_inflation_ratio_median": 1.0,
+      "overlay_inflation_p90": 1.05,
+      "adjacent_containment85_share_median": 0.0,
+      "decks_with_overlay_share_ge_30pct": 1
+    }
+  },
+  "nsfc_official_manual": {
+    "n": 1,
+    "distinct_sources": 1,
+    "distinct_github_owners": null,
+    "pptx": 0,
+    "pdf": 1,
+    "lang": {
+      "zh": 1
+    },
+    "rights": {
+      "no_explicit_or_no_license": 1
+    },
+    "pages_median": 14,
+    "pages_min": 14,
+    "pages_max": 14,
+    "pages_iqr": null,
+    "words_per_page_mean_median": 219.07,
+    "deck_median_words_per_page_median": 226.5,
+    "pictures_per_page_median": 5.14,
+    "share_of_pages_with_large_image_median": 0.714,
+    "median_title_chars_median": 9.0,
+    "aspect_ratio_buckets_pct": {
+      "16:9": 100.0
+    },
+    "top_fonts_by_span_count": [
+      [
+        "microsoftyahei",
+        272
+      ],
+      [
+        "microsoftyahei-bold",
+        101
+      ],
+      [
+        "arialmt",
+        73
+      ],
+      [
+        "wingdings-regular",
+        27
+      ],
+      [
+        "simhei",
+        20
+      ]
+    ]
+  },
+  "nsfc_policy_training": {
+    "n": 10,
+    "distinct_sources": 10,
+    "distinct_github_owners": null,
+    "pptx": 2,
+    "pdf": 8,
+    "lang": {
+      "zh": 10
+    },
+    "rights": {
+      "no_explicit_or_no_license": 10
+    },
+    "pages_median": 40.0,
+    "pages_min": 30,
+    "pages_max": 122,
+    "pages_iqr": [
+      32.5,
+      75.2
+    ],
+    "words_per_page_mean_median": 141.2,
+    "deck_median_words_per_page_median": 138.75,
+    "pictures_per_page_median": 1.82,
+    "share_of_pages_with_large_image_median": 1.0,
+    "median_title_chars_median": 12.25,
+    "aspect_ratio_buckets_pct": {
+      "16:9": 41.2,
+      "4:3": 50.8,
+      "other": 8.0
+    },
+    "top_fonts_by_span_count": [
+      [
+        "microsoftyahei-bold",
+        1520
+      ],
+      [
+        "î¢èíñåºú,bold",
+        819
+      ],
+      [
+        "å¾®è½¯éé»,bold",
+        627
+      ],
+      [
+        "microsoftyahei",
+        504
+      ],
+      [
+        "fangsong_gb2312",
+        440
+      ],
+      [
+        "wingdings-regular",
+        422
+      ],
+      [
+        "楷体_gb2312",
+        339
+      ],
+      [
+        "simhei",
+        293
+      ]
+    ],
+    "pdf_overlay_analysis": {
+      "pdf_n": 8,
+      "pdf_physical_pages_median": 35.5,
+      "estimated_non_overlay_pages_median": 35.0,
+      "overlay_inflation_ratio_median": 1.03,
+      "overlay_inflation_p90": 1.07,
+      "adjacent_containment85_share_median": 0.034,
+      "decks_with_overlay_share_ge_30pct": 0
+    }
+  },
+  "other_degree_defense": {
+    "n": 72,
+    "distinct_sources": 72,
+    "distinct_github_owners": 70,
+    "pptx": 8,
+    "pdf": 64,
+    "lang": {
+      "en": 61,
+      "non_en_latin": 8,
+      "latin_script": 3
+    },
+    "rights": {
+      "no_explicit_or_no_license": 65,
+      "open_license": 7
+    },
+    "pages_median": 47.0,
+    "pages_min": 12,
+    "pages_max": 243,
+    "pages_iqr": [
+      31.2,
+      80.8
+    ],
+    "words_per_page_mean_median": 52.48,
+    "deck_median_words_per_page_median": 48.0,
+    "pictures_per_page_median": 1.01,
+    "share_of_pages_with_large_image_median": 0.491,
+    "median_title_chars_median": 22.0,
+    "aspect_ratio_buckets_pct": {
+      "16:10": 2.1,
+      "16:9": 41.9,
+      "4:3": 55.1,
+      "other": 0.9
+    },
+    "top_fonts_by_span_count": [
+      [
+        "cmss10",
+        49243
+      ],
+      [
+        "lmsans10-regular",
+        43792
+      ],
+      [
+        "lmsans8-regular",
+        31047
+      ],
+      [
+        "cmss8",
+        22452
+      ],
+      [
+        "nimbussanl-regu",
+        16281
+      ],
+      [
+        "lmsans10-bold",
+        11790
+      ],
+      [
+        "cmr8",
+        9926
+      ],
+      [
+        "cmssi10",
+        8423
+      ]
+    ],
+    "pdf_overlay_analysis": {
+      "pdf_n": 64,
+      "pdf_physical_pages_median": 48.5,
+      "estimated_non_overlay_pages_median": 36.0,
+      "overlay_inflation_ratio_median": 1.21,
+      "overlay_inflation_p90": 3.05,
+      "adjacent_containment85_share_median": 0.196,
+      "decks_with_overlay_share_ge_30pct": 25
+    }
+  },
+  "phd_defense": {
+    "n": 59,
+    "distinct_sources": 53,
+    "distinct_github_owners": 50,
+    "pptx": 7,
+    "pdf": 52,
+    "lang": {
+      "en": 54,
+      "zh": 2,
+      "non_en_latin": 3
+    },
+    "rights": {
+      "no_explicit_or_no_license": 56,
+      "open_license": 3
+    },
+    "pages_median": 68,
+    "pages_min": 21,
+    "pages_max": 352,
+    "pages_iqr": [
+      42.0,
+      104.0
+    ],
+    "words_per_page_mean_median": 60.64,
+    "deck_median_words_per_page_median": 53,
+    "pictures_per_page_median": 1.04,
+    "share_of_pages_with_large_image_median": 0.509,
+    "median_title_chars_median": 25.5,
+    "aspect_ratio_buckets_pct": {
+      "16:9": 48.8,
+      "4:3": 48.8,
+      "other": 2.4
+    },
+    "top_fonts_by_span_count": [
+      [
+        "cmss10",
+        24085
+      ],
+      [
+        "cmss8",
+        23294
+      ],
+      [
+        "nimbussanl-regu",
+        17731
+      ],
+      [
+        "lmroman10-regular",
+        14927
+      ],
+      [
+        "cmssbx10",
+        14376
+      ],
+      [
+        "lmsans8-regular",
+        13707
+      ],
+      [
+        "helvetica",
+        11673
+      ],
+      [
+        "lmsans9-regular",
+        9101
+      ]
+    ],
+    "pdf_overlay_analysis": {
+      "pdf_n": 52,
+      "pdf_physical_pages_median": 69.5,
+      "estimated_non_overlay_pages_median": 49.0,
+      "overlay_inflation_ratio_median": 1.21,
+      "overlay_inflation_p90": 2.14,
+      "adjacent_containment85_share_median": 0.249,
+      "decks_with_overlay_share_ge_30pct": 22
+    }
+  },
+  "phd_pre_or_proposal": {
+    "n": 5,
+    "distinct_sources": 5,
+    "distinct_github_owners": 5,
+    "pptx": 2,
+    "pdf": 3,
+    "lang": {
+      "en": 4,
+      "zh": 1
+    },
+    "rights": {
+      "no_explicit_or_no_license": 5
+    },
+    "pages_median": 31,
+    "pages_min": 22,
+    "pages_max": 180,
+    "pages_iqr": [
+      26.0,
+      139.0
+    ],
+    "words_per_page_mean_median": 72.1,
+    "deck_median_words_per_page_median": 67.0,
+    "pictures_per_page_median": 0.68,
+    "share_of_pages_with_large_image_median": 0.452,
+    "median_title_chars_median": 19.0,
+    "aspect_ratio_buckets_pct": {
+      "16:10": 8.3,
+      "16:9": 14.7,
+      "4:3": 77.0
+    },
+    "top_fonts_by_span_count": [
+      [
+        "cmss8",
+        10095
+      ],
+      [
+        "cmss10",
+        5973
+      ],
+      [
+        "firasans-light",
+        3616
+      ],
+      [
+        "sfss1095",
+        1986
+      ],
+      [
+        "cmssi8",
+        1789
+      ],
+      [
+        "cmss12",
+        1232
+      ],
+      [
+        "latinmodernmath-regular",
+        1190
+      ],
+      [
+        "firasans-book",
+        1124
+      ]
+    ]
+  },
+  "_totals": {
+    "input_feature_file_sha256": "0846afdabe2564513bbd80d5b5fcc607d300d392b1b640ee03302bb907f412df",
+    "feature_rows_extracted": 1047,
+    "accepted_core_total": 410,
+    "aux_retained_total": 112,
+    "core_pptx": 100,
+    "all_retained_total": 522,
+    "excluded_total": 525
+  },
+  "conference_research__zh": {
+    "n": 2,
+    "distinct_sources": 2,
+    "distinct_github_owners": 1,
+    "pptx": 2,
+    "pdf": 0,
+    "lang": {
+      "zh": 2
+    },
+    "rights": {
+      "no_explicit_or_no_license": 2
+    },
+    "pages_median": 35.5,
+    "pages_min": 12,
+    "pages_max": 59,
+    "pages_iqr": null,
+    "words_per_page_mean_median": 85.31,
+    "deck_median_words_per_page_median": 78.25,
+    "pictures_per_page_median": 0.53,
+    "share_of_pages_with_large_image_median": 0.28,
+    "median_title_chars_median": 14.5,
+    "aspect_ratio_buckets_pct": {
+      "16:9": 100.0
+    },
+    "top_fonts_by_span_count": [
+      [
+        "arial",
+        633
+      ],
+      [
+        "inter",
+        364
+      ],
+      [
+        "noto sans tc",
+        201
+      ],
+      [
+        "微软雅黑",
+        163
+      ],
+      [
+        "microsoft yahei",
+        135
+      ],
+      [
+        "space grotesk",
+        61
+      ],
+      [
+        "calibri",
+        56
+      ],
+      [
+        "microsoft yahei ui",
+        20
+      ]
+    ]
+  },
+  "conference_research__en": {
+    "n": 319,
+    "distinct_sources": 287,
+    "distinct_github_owners": 68,
+    "pptx": 82,
+    "pdf": 237,
+    "lang": {
+      "en": 319
+    },
+    "rights": {
+      "open_license": 29,
+      "no_explicit_or_no_license": 290
+    },
+    "pages_median": 28,
+    "pages_min": 8,
+    "pages_max": 164,
+    "pages_iqr": [
+      20.0,
+      42.0
+    ],
+    "words_per_page_mean_median": 43.16,
+    "deck_median_words_per_page_median": 40,
+    "pictures_per_page_median": 1.0,
+    "share_of_pages_with_large_image_median": 0.5,
+    "median_title_chars_median": 26.0,
+    "aspect_ratio_buckets_pct": {
+      "16:10": 0.3,
+      "16:9": 83.8,
+      "4:3": 15.2,
+      "other": 0.7
+    },
+    "top_fonts_by_span_count": [
+      [
+        "arialmt",
+        27268
+      ],
+      [
+        "calibri",
+        26303
+      ],
+      [
+        "cmss10",
+        17856
+      ],
+      [
+        "lmsans10-regular",
+        12231
+      ],
+      [
+        "cmr10",
+        8526
+      ],
+      [
+        "arial-boldmt",
+        7326
+      ],
+      [
+        "calibri-bold",
+        7225
+      ],
+      [
+        "aptos",
+        6006
+      ]
+    ]
+  },
+  "conference_research__non_en_latin": {
+    "n": 9,
+    "distinct_sources": 7,
+    "distinct_github_owners": 5,
+    "pptx": 4,
+    "pdf": 5,
+    "lang": {
+      "non_en_latin": 9
+    },
+    "rights": {
+      "no_explicit_or_no_license": 8,
+      "open_license": 1
+    },
+    "pages_median": 31,
+    "pages_min": 17,
+    "pages_max": 66,
+    "pages_iqr": [
+      18.5,
+      54.5
+    ],
+    "words_per_page_mean_median": 20.95,
+    "deck_median_words_per_page_median": 16.0,
+    "pictures_per_page_median": 1.32,
+    "share_of_pages_with_large_image_median": 0.588,
+    "median_title_chars_median": 23.5,
+    "aspect_ratio_buckets_pct": {
+      "16:9": 74.7,
+      "4:3": 25.3
+    },
+    "top_fonts_by_span_count": [
+      [
+        "verdana",
+        1431
+      ],
+      [
+        "arial",
+        832
+      ],
+      [
+        "gillsans",
+        584
+      ],
+      [
+        "lmsans10-regular",
+        420
+      ],
+      [
+        "raleway-regular",
+        366
+      ],
+      [
+        "arialmt",
+        270
+      ],
+      [
+        "courier new",
+        158
+      ],
+      [
+        "raleway-bold",
+        141
+      ]
+    ]
+  },
+  "phd_defense__zh": {
+    "n": 2,
+    "distinct_sources": 2,
+    "distinct_github_owners": 2,
+    "pptx": 1,
+    "pdf": 1,
+    "lang": {
+      "zh": 2
+    },
+    "rights": {
+      "no_explicit_or_no_license": 2
+    },
+    "pages_median": 52.0,
+    "pages_min": 51,
+    "pages_max": 53,
+    "pages_iqr": null,
+    "words_per_page_mean_median": 182.96,
+    "deck_median_words_per_page_median": 174.0,
+    "pictures_per_page_median": 0.52,
+    "share_of_pages_with_large_image_median": 0.302,
+    "median_title_chars_median": 12.5,
+    "aspect_ratio_buckets_pct": {
+      "4:3": 100.0
+    },
+    "top_fonts_by_span_count": [
+      [
+        "stxihei",
+        2773
+      ],
+      [
+        "lmroman7-italic",
+        1574
+      ],
+      [
+        "cmr8",
+        977
+      ],
+      [
+        "lmsans8-regular",
+        966
+      ],
+      [
+        "lmroman8-italic",
+        878
+      ],
+      [
+        "cambria math",
+        70
+      ],
+      [
+        "impact",
+        27
+      ],
+      [
+        "+mn-lt",
+        17
+      ]
+    ]
+  },
+  "phd_defense__en": {
+    "n": 54,
+    "distinct_sources": 48,
+    "distinct_github_owners": 45,
+    "pptx": 6,
+    "pdf": 48,
+    "lang": {
+      "en": 54
+    },
+    "rights": {
+      "no_explicit_or_no_license": 51,
+      "open_license": 3
+    },
+    "pages_median": 66.5,
+    "pages_min": 21,
+    "pages_max": 206,
+    "pages_iqr": [
+      41.8,
+      101.0
+    ],
+    "words_per_page_mean_median": 60.31,
+    "deck_median_words_per_page_median": 52.5,
+    "pictures_per_page_median": 1.1,
+    "share_of_pages_with_large_image_median": 0.493,
+    "median_title_chars_median": 25.5,
+    "aspect_ratio_buckets_pct": {
+      "16:9": 57.3,
+      "4:3": 39.9,
+      "other": 2.8
+    },
+    "top_fonts_by_span_count": [
+      [
+        "cmss8",
+        21980
+      ],
+      [
+        "cmss10",
+        18823
+      ],
+      [
+        "nimbussanl-regu",
+        15691
+      ],
+      [
+        "lmroman10-regular",
+        14927
+      ],
+      [
+        "lmsans8-regular",
+        12741
+      ],
+      [
+        "cmssbx10",
+        12133
+      ],
+      [
+        "helvetica",
+        9668
+      ],
+      [
+        "lmsans9-regular",
+        9101
+      ]
+    ]
+  },
+  "phd_defense__non_en_latin": {
+    "n": 3,
+    "distinct_sources": 3,
+    "distinct_github_owners": 3,
+    "pptx": 0,
+    "pdf": 3,
+    "lang": {
+      "non_en_latin": 3
+    },
+    "rights": {
+      "no_explicit_or_no_license": 3
+    },
+    "pages_median": 134,
+    "pages_min": 108,
+    "pages_max": 352,
+    "pages_iqr": null,
+    "words_per_page_mean_median": 53.8,
+    "deck_median_words_per_page_median": 49.0,
+    "pictures_per_page_median": 0.99,
+    "share_of_pages_with_large_image_median": 0.509,
+    "median_title_chars_median": 30.0,
+    "aspect_ratio_buckets_pct": {
+      "4:3": 100.0
+    },
+    "top_fonts_by_span_count": [
+      [
+        "cmss10",
+        5262
+      ],
+      [
+        "cmssbx10",
+        2243
+      ],
+      [
+        "nimbussanl-regu",
+        2040
+      ],
+      [
+        "helvetica",
+        2005
+      ],
+      [
+        "cmss8",
+        1314
+      ],
+      [
+        "cmssi10",
+        955
+      ],
+      [
+        "opensymbol",
+        807
+      ],
+      [
+        "liberationserif-italic",
+        801
+      ]
+    ]
+  },
+  "methodology": {
+    "version": "6.7.6-academic-trained / corpus v4",
+    "date": "2026-12-25",
+    "total_candidate_records_extracted": 1047,
+    "core_retained": 410,
+    "auxiliary_retained_separate_buckets": 112,
+    "excluded_total": 525,
+    "core_pptx_count": 100,
+    "core_pdf_count": 310,
+    "all_retained_pptx_count": 127,
+    "all_retained_pdf_count": 395,
+    "independence_caps": {
+      "github_max_per_repo_per_group": 2,
+      "github_max_per_owner_per_group": 3,
+      "osf_max_per_node_per_group": 2,
+      "usenix_max_per_conference_year": 20
+    },
+    "deduplication": [
+      "SHA256 exact match",
+      "same GitHub repo + file stem export pair (PPTX preferred over PDF)",
+      "body-shingle 4-gram Jaccard >=0.66 (or title-set Jaccard >=0.72 with close page counts)"
+    ],
+    "core_min_pages": {
+      "conference_research": 8,
+      "phd_defense": 12,
+      "nsfc_experience_or_policy": 8
+    },
+    "exclusion_reason_counts_normalized": {
+      "not_clearly_target_genre": 109,
+      "source_cap_usenix_per_conference": 86,
+      "fewer_than_5_pages": 65,
+      "portrait_or_not_slides": 50,
+      "source_cap_max2_per_osf_node": 37,
+      "source_cap_max_per_repo": 23,
+      "defense_hint_without_defense_context": 22,
+      "not_target:course_or_lecture": 17,
+      "near_duplicate_jaccard=X": 17,
+      "not_target:software_tutorial_or_library_or_meta_workshop": 13,
+      "tool_or_generator_repo": 12,
+      "not_target:university_course_code": 9,
+      "duplicate_pptx_pdf_export_pair": 9,
+      "conference_research_under_8_pages": 8,
+      "not_target:osf_course_lecture_node": 5,
+      "duplicate_sha256": 5,
+      "tutorial_too_short": 3,
+      "defense_under_12_pages": 3,
+      "placeholder_like_deck": 2,
+      "too_little_extractable_text": 2,
+      "extract_error:FileDataError: Failed to open source file": 2,
+      "manual_review:not_nsfc_topic_sar_report": 2,
+      "manual_review:academic_milestone_proposal_not_final_defense": 2,
+      "manual_review:tool_demo_deck": 1,
+      "not_target:dutch_classroom_exercise": 1,
+      "manual_review:career_tools_talk": 1,
+      "not_target:student_chapter_report_format": 1,
+      "group_meeting_too_short": 1,
+      "extract_error:NotImplementedError: Shape instance of unrecognized shape ty": 1,
+      "manual_review:librarian_guide_not_defense": 1
+    },
+    "native_object_usage_on_core_pptx": {
+      "all_core_pptx": {
+        "n": 100,
+        "with_native_chart": {
+          "n": 100,
+          "with": 8,
+          "pct": 8.0
+        },
+        "with_native_table": {
+          "n": 100,
+          "with": 34,
+          "pct": 34.0
+        },
+        "with_omml_equation_pages": {
+          "n": 100,
+          "with": 6,
+          "pct": 6.0
+        }
+      },
+      "conference_research_pptx": {
+        "n": 90,
+        "with_native_chart": {
+          "n": 90,
+          "with": 8,
+          "pct": 8.9
+        },
+        "with_native_table": {
+          "n": 90,
+          "with": 31,
+          "pct": 34.4
+        },
+        "with_omml_equation_pages": {
+          "n": 90,
+          "with": 4,
+          "pct": 4.4
+        }
+      },
+      "phd_defense_pptx": {
+        "n": 7,
+        "with_native_chart": {
+          "n": 7,
+          "with": 0,
+          "pct": 0.0
+        },
+        "with_native_table": {
+          "n": 7,
+          "with": 2,
+          "pct": 28.6
+        },
+        "with_omml_equation_pages": {
+          "n": 7,
+          "with": 2,
+          "pct": 28.6
+        }
+      }
+    },
+    "rights_notice": "Raw third-party PDF/PPTX files are NOT redistributed in this package. GitHub repos without an SPDX license default to all-rights-reserved even when publicly accessible; public availability is not a redistribution license. Catalog carries source_url, sha256, license metadata tier and derived statistics only."
+  }
+}

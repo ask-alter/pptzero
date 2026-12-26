@@ -1,0 +1,4 @@
+interface:
+  display_name: "pptzero"
+  short_description: "创建和编辑可修改的学术报告、基金预演、毕业答辩和图文演示文稿"
+  default_prompt: "请用 $pptzero 根据我的材料和汇报时长制作可编辑的学术演示文稿。"
